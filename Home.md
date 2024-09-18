@@ -23,12 +23,12 @@
 
 ## Shelly's DOM specification
 
-![DomSpec](/media/DomDiagram.png)
+![DomSpec](https://github.com/galvao-eti/shelly/blob/main/media/DomDiagram.png)
 
 Shelly uses only 6 HTML elements, with four types: `div`, `input`, `pre` and `span`. This diagram should give you enough information to manipulate and/or add styles to shelly's elements to your heart's content.
 
 ## Shelly's history feature analysis
 
-![historyLogicScreenshot](/media/historyLogicScreenshot.png)
+![historyLogicScreenshot](https://github.com/galvao-eti/shelly/blob/main/media/historyLogicScreenshot.png)
 
-Working on the history feature was a true delight. It didn't required me to tabulate all the tests, but if you're interested you can find the spreadhseet [here](/documentation/historyLogic.ods), in the documentation folder.
+Working on the history feature was a true delight. It didn't required me to tabulate all the tests, but if you're interested you can find the spreadhseet [here](https://github.com/galvao-eti/shelly/blob/main/documentation/historyLogic.ods), in the documentation folder.
