@@ -15,6 +15,7 @@
 |API.endpoint|General endpoint for processing input|`string`|-|
 |API.cors|If the requests should be done with CORS|`bool`|-|
 |debug|If you wish to see the server response in the console|`bool`|`false` for Production|
+|MOTD|Message Of The Day|`string`|-|
 |history.maxLength|Maximum number of entries in the history|`number`|-|
 |history.useLocalStorage|If history should be persisted on local storage|`bool`|-|
 |history.storeDuplicates|If commands that are issued repeatedely should be stored|`bool`|`false`|
