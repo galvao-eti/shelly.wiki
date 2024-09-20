@@ -1,7 +1,5 @@
 # Welcome to shelly's wiki!
 
-**Important**: This wiki becomes valid starting at the upcoming version 0.3.0-beta.
-
 ## Configuration
 
 |Key|Meaning|Type|Recommended Value|
