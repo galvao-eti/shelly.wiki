@@ -11,7 +11,7 @@
 |API.port|HTTP Server port|`null`\|`number`|-|
 |API.urlSeparator|Separator between URL segments|`string`|`"/"`|
 |API.endpoint|General endpoint for processing input|`string`|-|
-|API.cors|If the requests should be done with CORS|`bool`|-|
+|API.CORS|If the requests should be done with CORS|`bool`|-|
 |debug|If you wish to see the server response in the console|`bool`|`false` for Production|
 |MOTD|Message Of The Day|`string`|-|
 |history.maxLength|Maximum number of entries in the history|`number`|-|
